@@ -1,5 +1,5 @@
 # Portfolio — Егор Бабушкин
 
-Портфолио UX/UI дизайнера: четыре кейса — NMS «ЦИСУСС», HandiFox Customer Portal, Street Style и Drift Comp.
+Портфолио UX/UI дизайнера: три кейса — NMS «ЦИСУСС», HandiFox Customer Portal и Drift Comp.
 
 🔗 **https://v-ch-co.github.io/portfolio/**
